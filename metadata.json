@@ -1,0 +1,6 @@
+{
+  "name": "Karsa Gear",
+  "description": "Toko aksesoris gadget modern dengan katalog lengkap, filter instan, wishlist, keranjang belanja tersimpan di browser, dan checkout rapi ke WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

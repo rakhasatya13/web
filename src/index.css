@@ -1,0 +1,321 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-navy-950: #0B1220;
+  --color-navy-900: #111B2E;
+  --color-navy-800: #1A2740;
+  --color-navy-700: #263554;
+  --color-brand-orange: #FF7A1A;
+  --color-brand-orange-hover: #E9680E;
+}
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+/* Smooth reveal on scroll */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(22px) scale(0.985);
+  transition:
+    opacity 620ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 620ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Page transition */
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-in {
+  animation: page-in 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hero staggered entrance & subtle Ken Burns drift */
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-rise {
+  opacity: 0;
+  animation: hero-rise 700ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes ken-burns {
+  0% { transform: scale(1) translate3d(0, 0, 0); }
+  50% { transform: scale(1.06) translate3d(-1%, -0.5%, 0); }
+  100% { transform: scale(1) translate3d(0, 0, 0); }
+}
+
+.animate-ken-burns {
+  animation: ken-burns 22s ease-in-out infinite;
+}
+
+/* Soft drifting ambient glows */
+@keyframes float-orb {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  33% { transform: translate3d(18px, -14px, 0) scale(1.08); }
+  66% { transform: translate3d(-14px, 12px, 0) scale(0.95); }
+}
+
+.animate-float-orb {
+  animation: float-orb 14s ease-in-out infinite;
+}
+
+.animate-float-orb-slow {
+  animation: float-orb 18s ease-in-out infinite reverse;
+}
+
+/* Cart icon pop when adding item */
+@keyframes cart-bump {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.22); }
+  70% { transform: scale(0.94); }
+  100% { transform: scale(1); }
+}
+
+.animate-cart-bump {
+  animation: cart-bump 360ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Heart pop when toggling wishlist */
+@keyframes heart-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.36); }
+  65% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+
+.animate-heart-pop {
+  animation: heart-pop 380ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Countdown digit tick */
+@keyframes tick-pop {
+  0% {
+    opacity: 0.45;
+    transform: translateY(-4px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-tick-pop {
+  animation: tick-pop 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Smooth marquee ticker */
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle CTA sheen swipe on hover */
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, 0.28) 50%, transparent 100%);
+  transform: translateX(-160%) skewX(-18deg);
+  transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.btn-sheen:hover::after {
+  transform: translateX(300%) skewX(-18deg);
+}
+
+/* Subtle pulse ring for WhatsApp button */
+@keyframes wa-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  75%, 100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.animate-wa-pulse {
+  animation: wa-pulse 2.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* Smooth nav active underline pop */
+@keyframes nav-underline-in {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+.animate-nav-underline {
+  transform-origin: center;
+  animation: nav-underline-in 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Drawer slide transitions */
+@keyframes slide-in-right {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-card-enter {
+  opacity: 0;
+  animation: card-enter 460ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-drawer-in {
+  animation: slide-in-right 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 200ms ease-out forwards;
+}
+
+.animate-toast-in {
+  animation: toast-in 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Subtle gradient text utility */
+.text-brand-gradient {
+  background: linear-gradient(120deg, #FF7A1A 0%, #FF9F43 45%, #38BDF8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .animate-page-in,
+  .animate-hero-rise,
+  .animate-ken-burns,
+  .animate-float-orb,
+  .animate-float-orb-slow,
+  .animate-cart-bump,
+  .animate-heart-pop,
+  .animate-tick-pop,
+  .animate-marquee,
+  .animate-wa-pulse,
+  .animate-nav-underline,
+  .animate-drawer-in,
+  .animate-fade-in,
+  .animate-toast-in,
+  .animate-card-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .btn-sheen::after {
+    display: none;
+  }
+}
+
+/* Focus visibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #FF7A1A;
+  outline-offset: 2px;
+}
+
+/* Tabular numerals for prices and countdown */
+.tabular-price {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for filter strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

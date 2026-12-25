@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karsa Gear — Aksesoris Gadget Premium</title>
+    <meta
+      name="description"
+      content="Toko aksesoris gadget modern dengan kurasi produk HP, laptop, tablet, smartwatch, audio, dan gaming. Pesan mudah dan cepat via WhatsApp."
+    />
+    <meta property="og:title" content="Karsa Gear — Aksesoris Gadget Premium" />
+    <meta
+      property="og:description"
+      content="Kurasi aksesoris gadget berdesain presisi untuk produktivitas dan gaya hidup harian. Checkout praktis langsung ke WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('karsa-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-[#0B1220] antialiased transition-colors duration-200 dark:bg-[#0B1220] dark:text-[#F4F6FA]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
