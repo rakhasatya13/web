@@ -4,12 +4,13 @@
 @theme {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-  --color-navy-950: #0B1220;
-  --color-navy-900: #111B2E;
-  --color-navy-800: #1A2740;
-  --color-navy-700: #263554;
-  --color-brand-orange: #FF7A1A;
-  --color-brand-orange-hover: #E9680E;
+  --color-nx-950: #160325;
+  --color-nx-900: #1E0533;
+  --color-nx-850: #280944;
+  --color-nx-800: #350E58;
+  --color-nx-700: #4A1678;
+  --color-nx-gold: #FFC82C;
+  --color-nx-gold-hover: #F5B400;
 }
 
 :root {
@@ -57,11 +58,11 @@ body {
   animation: page-in 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-/* Hero staggered entrance & subtle Ken Burns drift */
+/* Hero staggered entrance */
 @keyframes hero-rise {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(18px);
   }
   to {
     opacity: 1;
@@ -71,20 +72,55 @@ body {
 
 .animate-hero-rise {
   opacity: 0;
-  animation: hero-rise 700ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: hero-rise 680ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-@keyframes ken-burns {
-  0% { transform: scale(1) translate3d(0, 0, 0); }
-  50% { transform: scale(1.06) translate3d(-1%, -0.5%, 0); }
-  100% { transform: scale(1) translate3d(0, 0, 0); }
+/* Floating hero showcase visual */
+@keyframes hero-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-0.6deg);
+  }
+  50% {
+    transform: translate3d(0, -12px, 0) rotate(0.6deg);
+  }
 }
 
-.animate-ken-burns {
-  animation: ken-burns 22s ease-in-out infinite;
+.animate-hero-float {
+  animation: hero-float 6.5s ease-in-out infinite;
 }
 
-/* Soft drifting ambient glows */
+/* Floating 3D glossy decorative orbs (inspired by modern retail tech showcases) */
+@keyframes orb-drift-a {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(10px, -18px, 0) scale(1.06); }
+}
+
+@keyframes orb-drift-b {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-14px, 14px, 0) scale(0.94); }
+}
+
+.nx-orb-gold {
+  border-radius: 9999px;
+  background: radial-gradient(circle at 32% 28%, #FFF4B8 0%, #FFD447 36%, #E59800 72%, #8A4B00 100%);
+  box-shadow: 0 12px 30px rgba(255, 200, 44, 0.32), inset -6px -8px 16px rgba(92, 46, 0, 0.35);
+}
+
+.nx-orb-purple {
+  border-radius: 9999px;
+  background: radial-gradient(circle at 32% 28%, #E9C7FF 0%, #A855F7 42%, #6D28D9 76%, #2E1065 100%);
+  box-shadow: 0 12px 30px rgba(168, 85, 247, 0.35), inset -6px -8px 16px rgba(30, 5, 51, 0.45);
+}
+
+.animate-orb-a {
+  animation: orb-drift-a 7.5s ease-in-out infinite;
+}
+
+.animate-orb-b {
+  animation: orb-drift-b 9s ease-in-out infinite;
+}
+
+/* Gentle ambient glow blobs */
 @keyframes float-orb {
   0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
   33% { transform: translate3d(18px, -14px, 0) scale(1.08); }
@@ -97,6 +133,59 @@ body {
 
 .animate-float-orb-slow {
   animation: float-orb 18s ease-in-out infinite reverse;
+}
+
+/* Lanyard hanging card sway */
+@keyframes lanyard-sway-left {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(1.5deg); }
+}
+
+@keyframes lanyard-sway-right {
+  0%, 100% { transform: rotate(2.5deg); }
+  50% { transform: rotate(-1.5deg); }
+}
+
+.animate-sway-left {
+  transform-origin: top center;
+  animation: lanyard-sway-left 6s ease-in-out infinite;
+}
+
+.animate-sway-right {
+  transform-origin: top center;
+  animation: lanyard-sway-right 6.8s ease-in-out infinite;
+}
+
+.lanyard-wrap:hover {
+  animation-play-state: paused;
+}
+
+/* 3D Flip Card for Official Channels */
+.flip-card {
+  perspective: 1100px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform-style: preserve-3d;
+}
+
+.flip-card.is-flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
 }
 
 /* Cart icon pop when adding item */
@@ -139,20 +228,6 @@ body {
   animation: tick-pop 280ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Smooth marquee ticker */
-@keyframes marquee-scroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-.animate-marquee {
-  animation: marquee-scroll 30s linear infinite;
-}
-
-.animate-marquee:hover {
-  animation-play-state: paused;
-}
-
 /* Subtle CTA sheen swipe on hover */
 .btn-sheen {
   position: relative;
@@ -164,7 +239,7 @@ body {
   position: absolute;
   inset: 0;
   width: 45%;
-  background: linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, 0.28) 50%, transparent 100%);
+  background: linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, 0.36) 50%, transparent 100%);
   transform: translateX(-160%) skewX(-18deg);
   transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
   pointer-events: none;
@@ -178,10 +253,10 @@ body {
 @keyframes wa-pulse {
   0% {
     transform: scale(1);
-    opacity: 0.55;
+    opacity: 0.5;
   }
   75%, 100% {
-    transform: scale(1.45);
+    transform: scale(1.42);
     opacity: 0;
   }
 }
@@ -257,14 +332,6 @@ body {
   animation: toast-in 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-/* Subtle gradient text utility */
-.text-brand-gradient {
-  background: linear-gradient(120deg, #FF7A1A 0%, #FF9F43 45%, #38BDF8 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
 /* Respect reduced motion preferences */
 @media (prefers-reduced-motion: reduce) {
   .reveal-item {
@@ -274,13 +341,16 @@ body {
   }
   .animate-page-in,
   .animate-hero-rise,
-  .animate-ken-burns,
+  .animate-hero-float,
+  .animate-orb-a,
+  .animate-orb-b,
   .animate-float-orb,
   .animate-float-orb-slow,
+  .animate-sway-left,
+  .animate-sway-right,
   .animate-cart-bump,
   .animate-heart-pop,
   .animate-tick-pop,
-  .animate-marquee,
   .animate-wa-pulse,
   .animate-nav-underline,
   .animate-drawer-in,
@@ -302,7 +372,7 @@ a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid #FF7A1A;
+  outline: 2px solid #FFC82C;
   outline-offset: 2px;
 }
 

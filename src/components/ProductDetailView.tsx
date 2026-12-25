@@ -62,7 +62,7 @@ export function ProductDetailView({
       <button
         type="button"
         onClick={onBack}
-        className="mb-6 inline-flex min-h-[40px] items-center gap-2 text-sm font-medium text-slate-600 transition-colors hover:text-[#0B1220] dark:text-slate-400 dark:hover:text-white"
+        className="mb-6 inline-flex min-h-[40px] items-center gap-2 text-sm font-medium text-slate-600 transition-colors hover:text-[#1E0533] dark:text-slate-400 dark:hover:text-white"
       >
         <ArrowLeft className="h-4 w-4" aria-hidden="true" />
         <span>Kembali ke Katalog</span>
@@ -72,7 +72,7 @@ export function ProductDetailView({
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
         {/* Gallery */}
         <div className="space-y-3 lg:col-span-7">
-          <div className="aspect-[4/3] w-full overflow-hidden rounded-3xl bg-[#DDE2E8] dark:bg-[#162033]">
+          <div className="aspect-[4/3] w-full overflow-hidden rounded-3xl bg-[#EDE7F6] dark:bg-[#310C54]">
             <SmartImage
               src={product.images[selectedImageIdx] ?? product.images[0]}
               alt={`${product.name} — gambar ${selectedImageIdx + 1}`}
@@ -90,9 +90,9 @@ export function ProductDetailView({
                   onClick={() => setSelectedImageIdx(idx)}
                   aria-label={`Tampilkan foto ${idx + 1} dari ${product.name}`}
                   aria-current={selectedImageIdx === idx}
-                  className={`aspect-[4/3] overflow-hidden rounded-xl bg-[#DDE2E8] transition-all dark:bg-[#162033] ${
+                  className={`aspect-[4/3] overflow-hidden rounded-xl bg-[#EDE7F6] transition-all dark:bg-[#310C54] ${
                     selectedImageIdx === idx
-                      ? 'ring-2 ring-[#FF7A1A] ring-offset-2 ring-offset-white dark:ring-offset-[#0B1220]'
+                      ? 'ring-2 ring-[#FFC82C] ring-offset-2 ring-offset-white dark:ring-offset-[#1E0533]'
                       : 'opacity-70 hover:opacity-100'
                   }`}
                 >
@@ -114,7 +114,7 @@ export function ProductDetailView({
               <span>{categoryName}</span>
               <span aria-hidden="true">·</span>
               <span className="inline-flex items-center gap-1 tabular-price">
-                <Star className="h-3.5 w-3.5 text-[#FF7A1A]" fill="currentColor" aria-hidden="true" />
+                <Star className="h-3.5 w-3.5 text-[#FFC82C]" fill="currentColor" aria-hidden="true" />
                 {product.rating.toFixed(1)} ({product.reviewCount} ulasan)
               </span>
               <span aria-hidden="true">·</span>
@@ -129,12 +129,12 @@ export function ProductDetailView({
               </span>
             </div>
 
-            <h1 className="text-2xl font-bold leading-tight tracking-tight text-[#0B1220] sm:text-3xl dark:text-white [text-wrap:balance]">
+            <h1 className="text-2xl font-bold leading-tight tracking-tight text-[#1E0533] sm:text-3xl dark:text-white [text-wrap:balance]">
               {product.name}
             </h1>
 
             <div className="mt-4 flex flex-wrap items-baseline gap-3">
-              <span className="tabular-price text-2xl font-bold text-[#0B1220] sm:text-3xl dark:text-white">
+              <span className="tabular-price text-2xl font-bold text-[#1E0533] sm:text-3xl dark:text-white">
                 {formatRupiah(product.price)}
               </span>
               {product.originalPrice && product.originalPrice > product.price && (
@@ -142,7 +142,7 @@ export function ProductDetailView({
                   <span className="tabular-price text-base text-slate-400 line-through dark:text-slate-500">
                     {formatRupiah(product.originalPrice)}
                   </span>
-                  <span className="text-sm font-semibold text-[#D95B00] dark:text-[#FF9549]">
+                  <span className="text-sm font-semibold text-[#B47900] dark:text-[#FFC82C]">
                     Hemat {discount}%
                   </span>
                 </>
@@ -155,7 +155,7 @@ export function ProductDetailView({
 
             {/* Color selector */}
             <div className="mt-6 border-t border-slate-200 pt-5 dark:border-white/10">
-              <p className="mb-3 text-sm font-medium text-[#0B1220] dark:text-white">
+              <p className="mb-3 text-sm font-medium text-[#1E0533] dark:text-white">
                 Pilihan Warna:{' '}
                 <span className="font-semibold text-slate-600 dark:text-slate-300">
                   {selectedColor}
@@ -172,7 +172,7 @@ export function ProductDetailView({
                       aria-pressed={active}
                       className={`inline-flex min-h-[42px] items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-medium transition-colors ${
                         active
-                          ? 'border-[#FF7A1A] bg-[#FF7A1A]/8 text-[#0B1220] dark:bg-[#FF7A1A]/15 dark:text-white'
+                          ? 'border-[#FFC82C] bg-[#FFC82C]/8 text-[#1E0533] dark:bg-[#FFC82C]/15 dark:text-white'
                           : 'border-slate-200 text-slate-700 hover:border-slate-400 dark:border-white/15 dark:text-slate-300'
                       }`}
                     >
@@ -191,7 +191,7 @@ export function ProductDetailView({
             {/* Quantity & actions */}
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <div
-                className="flex h-12 items-center rounded-xl border border-slate-200 bg-white dark:border-white/15 dark:bg-[#111B2E]"
+                className="flex h-12 items-center rounded-xl border border-slate-200 bg-white dark:border-white/15 dark:bg-[#260842]"
                 aria-label="Pengatur jumlah"
               >
                 <button
@@ -203,7 +203,7 @@ export function ProductDetailView({
                 >
                   <Minus className="h-4 w-4" aria-hidden="true" />
                 </button>
-                <span className="tabular-price w-8 text-center text-sm font-semibold text-[#0B1220] dark:text-white">
+                <span className="tabular-price w-8 text-center text-sm font-semibold text-[#1E0533] dark:text-white">
                   {quantity}
                 </span>
                 <button
@@ -220,7 +220,7 @@ export function ProductDetailView({
               <button
                 type="button"
                 onClick={handleAdd}
-                className="inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-[#FF7A1A] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#E9680E]"
+                className="inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-[#FFC82C] px-5 text-sm font-bold text-[#1E0533] transition-colors hover:bg-[#F5B400]"
               >
                 <ShoppingBag className="h-4 w-4" aria-hidden="true" />
                 <span>Tambah ke Keranjang</span>
@@ -233,7 +233,7 @@ export function ProductDetailView({
                 aria-pressed={isWishlisted}
                 className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border transition-colors ${
                   isWishlisted
-                    ? 'border-[#FF7A1A] bg-[#FF7A1A]/10 text-[#FF7A1A]'
+                    ? 'border-[#FFC82C] bg-[#FFC82C]/10 text-[#FFC82C]'
                     : 'border-slate-200 text-slate-600 hover:border-slate-400 dark:border-white/15 dark:text-slate-300'
                 }`}
               >
@@ -247,14 +247,14 @@ export function ProductDetailView({
 
             {/* Specifications */}
             <div className="mt-8 border-t border-slate-200 pt-6 dark:border-white/10">
-              <h2 className="mb-3 text-sm font-semibold text-[#0B1220] dark:text-white">
+              <h2 className="mb-3 text-sm font-semibold text-[#1E0533] dark:text-white">
                 Spesifikasi
               </h2>
               <dl className="divide-y divide-slate-100 text-sm dark:divide-white/8">
                 {product.specs.map((spec) => (
                   <div key={spec.label} className="flex justify-between gap-4 py-2.5">
                     <dt className="text-slate-500 dark:text-slate-400">{spec.label}</dt>
-                    <dd className="text-right font-medium text-[#0B1220] dark:text-slate-100">
+                    <dd className="text-right font-medium text-[#1E0533] dark:text-slate-100">
                       {spec.value}
                     </dd>
                   </div>
@@ -264,14 +264,14 @@ export function ProductDetailView({
 
             {/* Compatible Devices */}
             <div className="mt-6 border-t border-slate-200 pt-6 dark:border-white/10">
-              <h2 className="mb-3 text-sm font-semibold text-[#0B1220] dark:text-white">
+              <h2 className="mb-3 text-sm font-semibold text-[#1E0533] dark:text-white">
                 Perangkat yang Cocok
               </h2>
               <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-300">
                 {product.compatibleDevices.map((dev) => (
                   <li key={dev} className="flex items-start gap-2">
                     <Check
-                      className="mt-0.5 h-4 w-4 shrink-0 text-[#FF7A1A]"
+                      className="mt-0.5 h-4 w-4 shrink-0 text-[#FFC82C]"
                       aria-hidden="true"
                     />
                     <span>{dev}</span>
@@ -285,7 +285,7 @@ export function ProductDetailView({
 
       {/* Similar Products */}
       <section className="mt-20 border-t border-slate-200 pt-14 dark:border-white/10">
-        <h2 className="mb-6 text-2xl font-bold tracking-tight text-[#0B1220] dark:text-white">
+        <h2 className="mb-6 text-2xl font-bold tracking-tight text-[#1E0533] dark:text-white">
           Produk Serupa
         </h2>
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -303,19 +303,19 @@ export function ProductDetailView({
       </section>
 
       {/* Mobile sticky buy bar (slim, compact under 15% cap) */}
-      <div className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-between gap-3 border-t border-slate-200 bg-white/95 px-4 py-2.5 backdrop-blur-md lg:hidden dark:border-white/10 dark:bg-[#0B1220]/95">
+      <div className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-between gap-3 border-t border-slate-200 bg-white/95 px-4 py-2.5 backdrop-blur-md lg:hidden dark:border-white/10 dark:bg-[#1E0533]/95">
         <div className="min-w-0">
           <p className="truncate text-[11px] text-slate-500 dark:text-slate-400">
             {selectedColor} · x{quantity}
           </p>
-          <p className="tabular-price text-base font-bold text-[#0B1220] dark:text-white">
+          <p className="tabular-price text-base font-bold text-[#1E0533] dark:text-white">
             {formatRupiah(product.price * quantity)}
           </p>
         </div>
         <button
           type="button"
           onClick={handleAdd}
-          className="inline-flex h-11 shrink-0 items-center gap-2 rounded-xl bg-[#FF7A1A] px-5 text-sm font-semibold text-white hover:bg-[#E9680E]"
+          className="inline-flex h-11 shrink-0 items-center gap-2 rounded-xl bg-[#FFC82C] px-5 text-sm font-bold text-[#1E0533] hover:bg-[#F5B400]"
         >
           <ShoppingBag className="h-4 w-4" aria-hidden="true" />
           <span>Tambah</span>

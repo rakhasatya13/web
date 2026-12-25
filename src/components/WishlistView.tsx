@@ -24,7 +24,7 @@ export function WishlistView({
   return (
     <section className="mx-auto max-w-[1200px] px-4 py-10 sm:px-6 sm:py-12">
       <div className="mb-8">
-        <h1 className="text-3xl font-bold tracking-tight text-[#0B1220] dark:text-white">
+        <h1 className="text-3xl font-bold tracking-tight text-[#1E0533] dark:text-white">
           Wishlist Anda
         </h1>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
@@ -39,7 +39,7 @@ export function WishlistView({
           <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-100 text-rose-500 dark:bg-rose-500/15 dark:text-rose-400">
             <Heart className="h-6 w-6" aria-hidden="true" />
           </div>
-          <h2 className="text-lg font-semibold text-[#0B1220] dark:text-white">
+          <h2 className="text-lg font-semibold text-[#1E0533] dark:text-white">
             Belum ada produk favorit
           </h2>
           <p className="mt-1.5 max-w-md text-sm text-slate-600 dark:text-slate-400">
@@ -48,7 +48,7 @@ export function WishlistView({
           <button
             type="button"
             onClick={onBrowseCatalog}
-            className="btn-sheen mt-6 inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-gradient-to-r from-[#FF7A1A] to-[#FF9436] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_8px_20px_rgba(255,122,26,0.28)] transition-all hover:-translate-y-0.5"
+            className="btn-sheen mt-6 inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-gradient-to-r from-[#FFC82C] to-[#F5B400] px-5 py-2.5 text-sm font-bold text-[#1E0533] shadow-[0_8px_20px_rgba(255,122,26,0.28)] transition-all hover:-translate-y-0.5"
           >
             <span>Lihat Katalog</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />

@@ -19,9 +19,9 @@ import type {
 } from './types/store';
 import { getSafeStorage, setSafeStorage } from './utils/storeLogic';
 
-const CART_STORAGE_KEY = 'karsa-cart';
-const WISHLIST_STORAGE_KEY = 'karsa-wishlist';
-const THEME_STORAGE_KEY = 'karsa-theme';
+const CART_STORAGE_KEY = 'nexora-cart';
+const WISHLIST_STORAGE_KEY = 'nexora-wishlist';
+const THEME_STORAGE_KEY = 'nexora-theme';
 
 const DEFAULT_FILTERS: FilterState = {
   search: '',
@@ -215,7 +215,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="flex min-h-screen flex-col bg-white text-[#0B1220] transition-colors duration-200 dark:bg-[#0B1220] dark:text-[#F4F6FA]">
+    <div className="flex min-h-screen flex-col bg-[#F6F1FC] text-[#1E0533] transition-colors duration-200 dark:bg-[#1A042B] dark:text-[#F8F5FC]">
       <Navbar
         activePage={activePage}
         cartCount={cartCount}
@@ -318,9 +318,9 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="animate-toast-in fixed bottom-20 left-1/2 z-50 flex max-w-[90vw] -translate-x-1/2 items-center gap-2 rounded-xl bg-[#0B1220] px-4 py-2.5 text-sm font-medium text-white shadow-lg sm:bottom-6 dark:bg-white dark:text-[#0B1220]"
+          className="animate-toast-in fixed bottom-20 left-1/2 z-50 flex max-w-[90vw] -translate-x-1/2 items-center gap-2 rounded-full bg-[#280944] px-4 py-2.5 text-sm font-medium text-white shadow-xl ring-1 ring-[#FFC82C]/30 sm:bottom-6 dark:bg-[#FFC82C] dark:text-[#1E0533]"
         >
-          <Check className="h-4 w-4 shrink-0 text-[#FF7A1A]" aria-hidden="true" />
+          <Check className="h-4 w-4 shrink-0 text-[#FFC82C] dark:text-[#1E0533]" aria-hidden="true" />
           <span className="truncate">{toast}</span>
         </div>
       )}

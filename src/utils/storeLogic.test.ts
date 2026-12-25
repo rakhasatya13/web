@@ -172,8 +172,8 @@ test('buildWhatsAppMessage and URL include items, address, courier, and total', 
   const courier = COURIERS[0];
   const msg = buildWhatsAppMessage(STORE_CONFIG, form, items, PRODUCTS, courier);
 
-  assert.match(msg, /Karsa Gear/);
-  assert.match(msg, /Karsa Volt GaN Charger 65W/);
+  assert.match(msg, /NEXORA/);
+  assert.match(msg, /NEXORA Volt GaN Charger 65W/);
   assert.match(msg, /Hitam Matte/);
   assert.match(msg, /Siti Rahma/);
   assert.match(msg, /JNE Reguler/);

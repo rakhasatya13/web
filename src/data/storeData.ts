@@ -17,19 +17,19 @@ import type {
 
 export const STORE_CONFIG: StoreConfig = {
   // Ganti dengan nama toko Anda, misalnya "RakaTech Store"
-  name: 'Karsa Gear',
+  name: 'NEXORA',
   tagline: 'Aksesoris presisi untuk perangkat harian Anda.',
   heroDescription:
     'Dirancang minimalis, tahan lama, dan siap meningkatkan kenyamanan kerja, perjalanan, serta hiburan di setiap gadget.',
   // Ganti dengan nomor WhatsApp Anda (format 628xxxxxxxxxx tanpa spasi/tanda +)
   whatsappNumber: '6281234567890',
-  email: 'halo@karsagear.id',
+  email: 'halo@nexora.id',
   city: 'Jakarta Selatan',
   operatingHours: 'Senin – Sabtu, 09.00 – 21.00 WIB',
   promoTitle: 'Penawaran Akhir Pekan: Hemat hingga 28%',
   promoSubtitle:
     'Pilihan charger GaN, perangkat audio ANC, dan aksesoris meja kerja dengan harga spesial sebelum hitung mundur berakhir.',
-  promoCode: 'KARSAWEEKEND',
+  promoCode: 'NEXORAWEEKEND',
   promoDurationHours: 42,
 };
 
@@ -76,7 +76,7 @@ export const CATEGORIES: CategoryInfo[] = [
     name: 'Gaming',
     shortName: 'Gaming',
     description: 'Mouse ultra-ringan, controller nirkabel, cooling pad, dan deskmat.',
-    image: '/src/assets/images/cat_audio_opt.jpg',
+    image: '/src/assets/images/products/gaming_controller.jpg',
   },
 ];
 
@@ -119,8 +119,8 @@ export const PRODUCTS: Product[] = [
   // ======================== KATEGORI: HP (4) ========================
   {
     id: 'hp-01',
-    slug: 'karsa-magsafe-case-matte-navy',
-    name: 'Karsa Shield Case Magnetik Matte',
+    slug: 'nexora-magsafe-case-matte-navy',
+    name: 'NEXORA Shield Case Magnetik Matte',
     category: 'hp',
     price: 289000,
     originalPrice: 369000,
@@ -138,7 +138,7 @@ export const PRODUCTS: Product[] = [
       '/src/assets/images/cat_hp_opt.jpg',
     ],
     colors: [
-      { name: 'Biru Gelap', hex: '#1B2A44' },
+      { name: 'Ungu Gelap', hex: '#1B2A44' },
       { name: 'Hitam Grafit', hex: '#1E2126' },
       { name: 'Oranye Terakota', hex: '#D9641E' },
     ],
@@ -153,8 +153,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'hp-02',
-    slug: 'karsa-gan-charger-65w-compact',
-    name: 'Karsa Volt GaN Charger 65W',
+    slug: 'nexora-gan-charger-65w-compact',
+    name: 'NEXORA Volt GaN Charger 65W',
     category: 'hp',
     price: 349000,
     originalPrice: 449000,
@@ -186,8 +186,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'hp-03',
-    slug: 'karsa-powerbank-slim-qi2-10000',
-    name: 'Karsa MagCell Power Bank 10.000 mAh',
+    slug: 'nexora-powerbank-slim-qi2-10000',
+    name: 'NEXORA MagCell Power Bank 10.000 mAh',
     category: 'hp',
     price: 459000,
     originalPrice: 549000,
@@ -206,7 +206,7 @@ export const PRODUCTS: Product[] = [
     ],
     colors: [
       { name: 'Abu Titanium', hex: '#6E7278' },
-      { name: 'Biru Gelap', hex: '#1B2A44' },
+      { name: 'Ungu Gelap', hex: '#1B2A44' },
     ],
     specs: [
       { label: 'Kapasitas', value: '10.000 mAh (38,5 Wh)' },
@@ -219,8 +219,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'hp-04',
-    slug: 'karsa-braided-usbc-cable-240w',
-    name: 'Karsa Core Kabel USB-C Braided 240W',
+    slug: 'nexora-braided-usbc-cable-240w',
+    name: 'NEXORA Core Kabel USB-C Braided 240W',
     category: 'hp',
     price: 129000,
     rating: 4.8,
@@ -252,8 +252,8 @@ export const PRODUCTS: Product[] = [
   // ======================== KATEGORI: LAPTOP / KOMPUTER (4) ========================
   {
     id: 'lp-01',
-    slug: 'karsa-ergo-laptop-stand-alloy',
-    name: 'Karsa Elevation Stand Laptop Aluminium',
+    slug: 'nexora-ergo-laptop-stand-alloy',
+    name: 'NEXORA Elevation Stand Laptop Aluminium',
     category: 'laptop',
     price: 389000,
     originalPrice: 469000,
@@ -283,8 +283,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'lp-02',
-    slug: 'karsa-mechanical-keyboard-75-wireless',
-    name: 'Karsa Tactile 75 Keyboard Mekanikal',
+    slug: 'nexora-mechanical-keyboard-75-wireless',
+    name: 'NEXORA Tactile 75 Keyboard Mekanikal',
     category: 'laptop',
     price: 1190000,
     originalPrice: 1450000,
@@ -315,8 +315,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'lp-03',
-    slug: 'karsa-usbc-hub-8in1-alloy',
-    name: 'Karsa Bridge Hub USB-C 8-in-1',
+    slug: 'nexora-usbc-hub-8in1-alloy',
+    name: 'NEXORA Bridge Hub USB-C 8-in-1',
     category: 'laptop',
     price: 499000,
     rating: 4.8,
@@ -332,7 +332,7 @@ export const PRODUCTS: Product[] = [
     ],
     colors: [
       { name: 'Abu Angkasa', hex: '#545B66' },
-      { name: 'Biru Gelap', hex: '#1B2A44' },
+      { name: 'Ungu Gelap', hex: '#1B2A44' },
     ],
     specs: [
       { label: 'Output Video', value: 'HDMI 2.0 hingga 4K @ 60Hz' },
@@ -345,8 +345,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'lp-04',
-    slug: 'karsa-sleeve-water-resistant-14',
-    name: 'Karsa Transit Sleeve Laptop 14–16"',
+    slug: 'nexora-sleeve-water-resistant-14',
+    name: 'NEXORA Transit Sleeve Laptop 14–16"',
     category: 'laptop',
     price: 329000,
     rating: 4.7,
@@ -360,7 +360,7 @@ export const PRODUCTS: Product[] = [
       '/src/assets/images/cat_laptop_opt.jpg',
     ],
     colors: [
-      { name: 'Biru Gelap', hex: '#16243B' },
+      { name: 'Ungu Gelap', hex: '#16243B' },
       { name: 'Hitam Slate', hex: '#23262C' },
     ],
     specs: [
@@ -376,8 +376,8 @@ export const PRODUCTS: Product[] = [
   // ======================== KATEGORI: TABLET (4) ========================
   {
     id: 'tb-01',
-    slug: 'karsa-folio-magnetic-tablet-case',
-    name: 'Karsa Folio Case Magnetik Lipat',
+    slug: 'nexora-folio-magnetic-tablet-case',
+    name: 'NEXORA Folio Case Magnetik Lipat',
     category: 'tablet',
     price: 349000,
     originalPrice: 419000,
@@ -394,7 +394,7 @@ export const PRODUCTS: Product[] = [
     ],
     colors: [
       { name: 'Abu Arang', hex: '#2B313B' },
-      { name: 'Biru Gelap', hex: '#16243B' },
+      { name: 'Ungu Gelap', hex: '#16243B' },
     ],
     specs: [
       { label: 'Material', value: 'Kulit PU Matte + Microfiber' },
@@ -407,8 +407,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'tb-02',
-    slug: 'karsa-active-stylus-palm-rejection',
-    name: 'Karsa Note Stylus Aktif Presisi',
+    slug: 'nexora-active-stylus-palm-rejection',
+    name: 'NEXORA Note Stylus Aktif Presisi',
     category: 'tablet',
     price: 279000,
     originalPrice: 349000,
@@ -438,8 +438,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'tb-03',
-    slug: 'karsa-foldable-tablet-stand-360',
-    name: 'Karsa Pivot Stand Tablet Aluminium',
+    slug: 'nexora-foldable-tablet-stand-360',
+    name: 'NEXORA Pivot Stand Tablet Aluminium',
     category: 'tablet',
     price: 239000,
     rating: 4.9,
@@ -468,8 +468,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'tb-04',
-    slug: 'karsa-paperfeel-screen-protector',
-    name: 'Karsa Sketch Pelindung Layar Paper-Feel',
+    slug: 'nexora-paperfeel-screen-protector',
+    name: 'NEXORA Sketch Pelindung Layar Paper-Feel',
     category: 'tablet',
     price: 159000,
     rating: 4.7,
@@ -496,8 +496,8 @@ export const PRODUCTS: Product[] = [
   // ======================== KATEGORI: SMARTWATCH (4) ========================
   {
     id: 'sw-01',
-    slug: 'karsa-titanium-link-watch-strap',
-    name: 'Karsa Forged Strap Titanium Link',
+    slug: 'nexora-titanium-link-watch-strap',
+    name: 'NEXORA Forged Strap Titanium Link',
     category: 'smartwatch',
     price: 649000,
     originalPrice: 799000,
@@ -529,8 +529,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'sw-02',
-    slug: 'karsa-sport-fluoroelastomer-band',
-    name: 'Karsa Active Band Fluoroelastomer',
+    slug: 'nexora-sport-fluoroelastomer-band',
+    name: 'NEXORA Active Band Fluoroelastomer',
     category: 'smartwatch',
     price: 189000,
     rating: 4.8,
@@ -546,7 +546,7 @@ export const PRODUCTS: Product[] = [
     ],
     colors: [
       { name: 'Oranye Signal', hex: '#D9641E' },
-      { name: 'Biru Gelap', hex: '#1B2A44' },
+      { name: 'Ungu Gelap', hex: '#1B2A44' },
       { name: 'Hitam Solid', hex: '#1A1C20' },
     ],
     specs: [
@@ -560,8 +560,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'sw-03',
-    slug: 'karsa-magnetic-watch-charging-dock',
-    name: 'Karsa Puck Dock Charger Magnetik',
+    slug: 'nexora-magnetic-watch-charging-dock',
+    name: 'NEXORA Puck Dock Charger Magnetik',
     category: 'smartwatch',
     price: 259000,
     rating: 4.8,
@@ -575,7 +575,7 @@ export const PRODUCTS: Product[] = [
       '/src/assets/images/cat_watch_opt.jpg',
     ],
     colors: [
-      { name: 'Biru Gelap', hex: '#1E2E4A' },
+      { name: 'Ungu Gelap', hex: '#1E2E4A' },
       { name: 'Hitam Arang', hex: '#1D2026' },
     ],
     specs: [
@@ -589,8 +589,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'sw-04',
-    slug: 'karsa-matte-watch-bumper-case',
-    name: 'Karsa Armor Bumper Smartwatch Matte',
+    slug: 'nexora-matte-watch-bumper-case',
+    name: 'NEXORA Armor Bumper Smartwatch Matte',
     category: 'smartwatch',
     price: 119000,
     rating: 4.7,
@@ -620,8 +620,8 @@ export const PRODUCTS: Product[] = [
   // ======================== KATEGORI: AUDIO (4) ========================
   {
     id: 'au-01',
-    slug: 'karsa-studio-anc-headphones',
-    name: 'Karsa Aether Headphone Wireless ANC',
+    slug: 'nexora-studio-anc-headphones',
+    name: 'NEXORA Aether Headphone Wireless ANC',
     category: 'audio',
     price: 1490000,
     originalPrice: 1890000,
@@ -653,8 +653,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'au-02',
-    slug: 'karsa-tws-anc-pro-earbuds',
-    name: 'Karsa Pulse TWS Earbuds ANC',
+    slug: 'nexora-tws-anc-pro-earbuds',
+    name: 'NEXORA Pulse TWS Earbuds ANC',
     category: 'audio',
     price: 679000,
     originalPrice: 799000,
@@ -685,8 +685,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'au-03',
-    slug: 'karsa-dark-edition-studio-monitor',
-    name: 'Karsa Monolith Headphone Studio Gelap',
+    slug: 'nexora-dark-edition-studio-monitor',
+    name: 'NEXORA Monolith Headphone Studio Gelap',
     category: 'audio',
     price: 1790000,
     rating: 4.9,
@@ -712,8 +712,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'au-04',
-    slug: 'karsa-tws-protective-case-shell',
-    name: 'Karsa Shell Case Pelindung Earbuds',
+    slug: 'nexora-tws-protective-case-shell',
+    name: 'NEXORA Shell Case Pelindung Earbuds',
     category: 'audio',
     price: 149000,
     rating: 4.7,
@@ -728,7 +728,7 @@ export const PRODUCTS: Product[] = [
     ],
     colors: [
       { name: 'Hitam Solid', hex: '#1B1D22' },
-      { name: 'Biru Gelap', hex: '#1B2A44' },
+      { name: 'Ungu Gelap', hex: '#1B2A44' },
       { name: 'Oranye Bata', hex: '#C85B1C' },
     ],
     specs: [
@@ -737,15 +737,15 @@ export const PRODUCTS: Product[] = [
       { label: 'Indikator LED', value: 'Tetap terlihat jelas' },
       { label: 'Berat', value: '24 gram' },
     ],
-    compatibleDevices: ['AirPods Pro 2', 'Karsa Pulse TWS'],
+    compatibleDevices: ['AirPods Pro 2', 'NEXORA Pulse TWS'],
     deviceTags: ['iPhone', 'Universal'],
   },
 
   // ======================== KATEGORI: GAMING (4) ========================
   {
     id: 'gm-01',
-    slug: 'karsa-ultralight-wireless-gaming-mouse',
-    name: 'Karsa Apex-Lite Mouse Gaming 52g',
+    slug: 'nexora-ultralight-wireless-gaming-mouse',
+    name: 'NEXORA Apex-Lite Mouse Gaming 52g',
     category: 'gaming',
     price: 699000,
     originalPrice: 879000,
@@ -776,8 +776,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'gm-02',
-    slug: 'karsa-wireless-gamepad-controller',
-    name: 'Karsa Vector Controller Nirkabel Pro',
+    slug: 'nexora-wireless-gamepad-controller',
+    name: 'NEXORA Vector Controller Nirkabel Pro',
     category: 'gaming',
     price: 549000,
     originalPrice: 649000,
@@ -808,8 +808,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'gm-03',
-    slug: 'karsa-cordura-deskmat-xl',
-    name: 'Karsa Glide Deskmat Cordura XL',
+    slug: 'nexora-cordura-deskmat-xl',
+    name: 'NEXORA Glide Deskmat Cordura XL',
     category: 'gaming',
     price: 249000,
     rating: 4.8,
@@ -823,7 +823,7 @@ export const PRODUCTS: Product[] = [
       '/src/assets/images/products/gaming_mouse.jpg',
     ],
     colors: [
-      { name: 'Biru Gelap', hex: '#152033' },
+      { name: 'Ungu Gelap', hex: '#152033' },
       { name: 'Hitam Arang', hex: '#1E2126' },
     ],
     specs: [
@@ -837,8 +837,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'gm-04',
-    slug: 'karsa-laptop-gaming-cooling-stand',
-    name: 'Karsa Aero Cooling Stand Laptop',
+    slug: 'nexora-laptop-gaming-cooling-stand',
+    name: 'NEXORA Aero Cooling Stand Laptop',
     category: 'gaming',
     price: 429000,
     rating: 4.7,
@@ -875,7 +875,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: 'Dimas Prasetyo',
     role: 'Product Designer',
     city: 'Bandung',
-    productName: 'Karsa Tactile 75 Keyboard Mekanikal',
+    productName: 'NEXORA Tactile 75 Keyboard Mekanikal',
     quote:
       'Awalnya ragu karena beralih dari keyboard full-size, tapi layout 75% dan suara ketiknya sangat halus. Meja kerja jadi jauh lebih lega.',
     rating: 5,
@@ -885,7 +885,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: 'Nadia Kusuma',
     role: 'Marketing Lead',
     city: 'Jakarta',
-    productName: 'Karsa Volt GaN Charger 65W',
+    productName: 'NEXORA Volt GaN Charger 65W',
     quote:
       'Dulu harus bawa dua adaptor saat dinas luar kota. Sekarang cukup satu charger ini untuk mengisi HP dan MacBook sekaligus tanpa panas berlebih.',
     rating: 5,
@@ -895,7 +895,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: 'Rizky Mahendra',
     role: 'Mahasiswa Informatika',
     city: 'Yogyakarta',
-    productName: 'Karsa Aether Headphone Wireless ANC',
+    productName: 'NEXORA Aether Headphone Wireless ANC',
     quote:
       'Dipakai belajar di kafe yang ramai tetap fokus berkat peredam bisingnya. Baterai awet seminggu dan pengemasan pengiriman juga rapi.',
     rating: 5,

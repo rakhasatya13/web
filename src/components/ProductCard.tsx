@@ -63,11 +63,11 @@ export function ProductCard({
   return (
     <article
       style={hasStagger ? { animationDelay: `${delayMs}ms` } : undefined}
-      className={`group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/70 bg-white shadow-[0_2px_8px_rgba(11,18,32,0.03)] transition-all duration-300 ease-out hover:-translate-y-1.5 ${accent.hoverBorder} ${accent.glowShadow} dark:border-white/10 dark:bg-[#111B2E] dark:shadow-none ${
+      className={`group flex h-full flex-col overflow-hidden rounded-2xl border border-purple-200/70 bg-white shadow-[0_4px_16px_rgba(30,5,51,0.05)] transition-all duration-300 ease-out hover:-translate-y-1.5 ${accent.hoverBorder} ${accent.glowShadow} dark:border-white/12 dark:bg-[#260842]/90 dark:shadow-none ${
         hasStagger ? 'animate-card-enter' : ''
       }`}
     >
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#DDE2E8] dark:bg-[#162033]">
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#EDE7F6] dark:bg-[#310C54]">
         <button
           type="button"
           onClick={() => onSelect(product)}
@@ -81,10 +81,9 @@ export function ProductCard({
           />
         </button>
 
-        {/* Quiet color accent dot in top-left to tie card subtly to its category */}
         <span
           aria-hidden="true"
-          className={`pointer-events-none absolute left-3 top-3 h-2.5 w-2.5 rounded-full ring-2 ring-white/90 transition-transform duration-300 group-hover:scale-125 dark:ring-[#0B1220]/80 ${accent.dot}`}
+          className={`pointer-events-none absolute left-3 top-3 h-2.5 w-2.5 rounded-full ring-2 ring-white/90 transition-transform duration-300 group-hover:scale-125 dark:ring-[#1A042B]/80 ${accent.dot}`}
         />
 
         <button
@@ -96,10 +95,10 @@ export function ProductCard({
               : `Simpan ${product.name} ke wishlist`
           }
           aria-pressed={isWishlisted}
-          className={`absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 shadow-sm backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:bg-white active:scale-95 dark:bg-[#0B1220]/80 dark:hover:bg-[#0B1220] ${
+          className={`absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 shadow-sm backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:bg-white active:scale-95 dark:bg-[#1A042B]/85 dark:hover:bg-[#1A042B] ${
             isWishlisted
               ? 'text-rose-500 dark:text-rose-400'
-              : 'text-slate-600 dark:text-slate-300'
+              : 'text-slate-600 dark:text-purple-100/80'
           }`}
         >
           <Heart
@@ -111,25 +110,25 @@ export function ProductCard({
       </div>
 
       <div className="flex flex-1 flex-col p-4">
-        <div className="mb-1.5 flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
+        <div className="mb-1.5 flex items-center gap-1.5 text-xs text-slate-500 dark:text-purple-200/70">
           <span className={`font-semibold ${accent.softText}`}>{categoryName}</span>
           {discount > 0 ? (
             <>
               <span aria-hidden="true">·</span>
-              <span className="font-semibold text-[#D95B00] dark:text-[#FF9549]">
+              <span className="font-semibold text-amber-700 dark:text-[#FFC82C]">
                 Hemat {discount}%
               </span>
             </>
           ) : product.isNew ? (
             <>
               <span aria-hidden="true">·</span>
-              <span className="font-medium text-[#0B1220] dark:text-slate-200">Terbaru</span>
+              <span className="font-medium text-purple-800 dark:text-white">Terbaru</span>
             </>
           ) : null}
           <span aria-hidden="true">·</span>
           <span className="inline-flex items-center gap-1 tabular-price">
             <Star
-              className="h-3 w-3 text-[#FF7A1A] transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110"
+              className="h-3 w-3 text-[#FFC82C] transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110"
               fill="currentColor"
               aria-hidden="true"
             />
@@ -140,7 +139,7 @@ export function ProductCard({
         <button
           type="button"
           onClick={() => onSelect(product)}
-          className="line-clamp-2 text-left text-[15px] font-semibold leading-snug text-[#0B1220] transition-colors hover:text-[#FF7A1A] dark:text-white dark:hover:text-[#FF9549]"
+          className="line-clamp-2 text-left text-[15px] font-semibold leading-snug text-[#1E0533] transition-colors hover:text-purple-700 dark:text-white dark:hover:text-[#FFC82C]"
         >
           {product.name}
         </button>
@@ -148,11 +147,11 @@ export function ProductCard({
         <div className="mt-auto flex items-end justify-between gap-2 pt-4">
           <div className="min-w-0">
             {product.originalPrice && product.originalPrice > product.price && (
-              <p className="tabular-price text-xs text-slate-400 line-through dark:text-slate-500">
+              <p className="tabular-price text-xs text-slate-400 line-through dark:text-purple-200/45">
                 {formatRupiah(product.originalPrice)}
               </p>
             )}
-            <p className="tabular-price text-[15px] font-bold text-[#0B1220] dark:text-white">
+            <p className="tabular-price text-[15px] font-bold text-[#1E0533] dark:text-[#FFC82C]">
               {formatRupiah(product.price)}
             </p>
           </div>
@@ -164,7 +163,7 @@ export function ProductCard({
             className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-all duration-200 active:scale-90 ${
               justAdded
                 ? 'scale-105 bg-emerald-500 text-white shadow-[0_6px_16px_rgba(16,185,129,0.35)]'
-                : 'bg-[#0B1220] text-white hover:scale-105 hover:bg-[#FF7A1A] hover:shadow-[0_6px_16px_rgba(255,122,26,0.32)] dark:bg-white dark:text-[#0B1220] dark:hover:bg-[#FF7A1A] dark:hover:text-white'
+                : 'bg-[#280944] text-[#FFC82C] hover:scale-105 hover:bg-[#FFC82C] hover:text-[#1E0533] hover:shadow-[0_6px_16px_rgba(255,200,44,0.35)] dark:bg-[#FFC82C] dark:text-[#1E0533] dark:hover:bg-[#F5B400]'
             }`}
           >
             {justAdded ? (
